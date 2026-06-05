@@ -1,0 +1,6 @@
+zstandard
+brotli
+xxhash
+fastapi
+uvicorn[standard]
+pytest
